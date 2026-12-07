@@ -59,12 +59,12 @@ import re
 # print(result) 
 
 # 4 ) re.sub() => replace all matches patterns ..
-text = 'python is easy'
-# print(text)
-result = re.sub('python','javascript',text)
-print(result)
+# text = 'python is easy'
+# # print(text)
+# result = re.sub('python','javascript',text)
+# print(result)
 
-text = 'order Id : 238725'
-result = re.sub(r"\d" ,"*" , text)
-print(result)
+# text = 'order Id : 238725'
+# result = re.sub(r"\d" ,"*" , text)
+# print(result)
 
